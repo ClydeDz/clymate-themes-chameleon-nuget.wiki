@@ -19,8 +19,10 @@ PM> Install-Package Clymate.Themes.Chameleon
 Installing this package adds an HTML file, CSS and SCSS files, a JavaScript file, images, a favicon image and a humans.txt file.    
 
 ## Release notes
+### v1.0.1   
+- Update link in release notes
 ### v1.0.0   
-Initial release.
+- Add NuGet package contents
 
 ## Credits
 (c) 2019 [Clyde D'Souza](https://clydedsouza.net)   
